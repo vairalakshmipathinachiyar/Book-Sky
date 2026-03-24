@@ -168,3 +168,32 @@ button{
     margin-top: 20px;
     margin-bottom: 20px;
 }
+
+
+
+@media (max-width: 600px) {
+
+  .small {
+    width: 90%;
+    height: auto;
+  }
+
+  .name {
+    width: 100%;
+  }
+
+  .aa {
+    left: 0;
+    padding: 10px;
+    justify-content: center;
+  }
+
+  .story {
+    width: 90%;
+  }
+
+  .operate {
+    right: 20px;
+    bottom: 20px;
+  }
+}
